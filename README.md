@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mahmoud Hany — Embedded Systems" width="100%">
+  <img src="banner.png" alt="Mahmoud Hany — Embedded Systems" width="100%">
 </p>
 
 
