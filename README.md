@@ -24,9 +24,7 @@ I write firmware in **bare-metal C / Embedded C** for **AVR** and **ARM-Cortex**
 | [**Car Parking Assistance System**](https://github.com/YOUR_USERNAME/CAR_PARKING_SYSTEM) | Distance measurement and collision-avoidance system using an Ultrasonic sensor and Input Capture Unit (ICU) with progressive LCD and buzzer warnings. | ATmega32 · ICU · Interrupts · Embedded C |
 | [**Dual-Mode Stopwatch**](https://github.com/YOUR_USERNAME/DUAL_MODE_STOPWATCH) | Real-time stopwatch displayed on 6-digit multiplexed 7-segment displays with modular drivers for Timers (CTC Mode) and External Interrupts. | ATmega32 · Timers · Interrupts · Embedded C |
 
-<p align="center">
-  <img src="assets/embedded_projects_overview.png" alt="Embedded Systems Projects Overview" width="760">
-</p>
+
 
 ---
 
